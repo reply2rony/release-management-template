@@ -1,0 +1,7 @@
+release_id,title,release_type,environment,planned_date,status,testing_status,approval_status,rollback_plan,owner_role,notes
+REL-001,Sample payroll module update,Normal,Production,2027-01-15,Planned,In progress,Pending,Restore previous version from backup,IT Lead,Fictional example record
+REL-002,Sample security patch bundle,Normal,Production,2027-01-20,Planned,Not started,Pending,Remove patches and restart services,System Admin,Fictional example record
+REL-003,Sample reporting dashboard fix,Emergency,Production,2027-01-10,Deployed,Passed,Approved,Revert to previous dashboard build,IT Support,Fictional example record
+REL-004,Sample new user onboarding form,Normal,Staging,2027-01-25,In testing,In progress,Pending,Disable new form and restore old form,IT Lead,Fictional example record
+REL-005,Sample database index optimisation,Normal,Production,2027-02-01,Planned,Not started,Pending,Drop new indexes if performance drops,Database Admin,Fictional example record
+REL-006,Sample email template refresh,Normal,Production,2027-01-12,Deployed,Passed,Approved,Restore previous templates,IT Support,Fictional example record
